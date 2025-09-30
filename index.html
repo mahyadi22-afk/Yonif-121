@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yonif 121 - Website Militer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Yonif 121</h1>
+        <nav>
+            <ul>
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="profil">
+            <h2>Profil Satuan</h2>
+            <p>
+                Yonif 121 adalah satuan infanteri yang bertugas menjaga keamanan dan kedaulatan NKRI. 
+                Satuan ini memiliki sejarah panjang dalam menjaga wilayah perbatasan dan siap melaksanakan operasi militer.
+            </p>
+        </section>
+        <section id="galeri">
+            <h2>Galeri Foto</h2>
+            <div class="gallery">
+                <img src="images/foto1.jpg" alt="Latihan Militer">
+                <img src="images/foto2.jpg" alt="Apel Pagi">
+                <img src="images/foto3.jpg" alt="Kegiatan Sosial">
+            </div>
+        </section>
+        <section id="kontak">
+            <h2>Kontak Satuan</h2>
+            <form id="contactForm">
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" name="nama" required>
+                <label for="pesan">Pesan:</label>
+                <textarea id="pesan" name="pesan" required></textarea>
+                <button type="submit">Kirim</button>
+            </form>
+            <div id="formMessage"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Yonif 121. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
